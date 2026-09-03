@@ -42,7 +42,6 @@ For an existing project, you can tell your agent: `Initialize DOX tree for this 
 ## Credits
 
 <p align="center">
-  Created by <strong><a href="https://www.agent-zero.ai/">Agent Zero</a></strong><br>
-  Open-source agentic AI framework<br>
-  <a href="https://www.agent-zero.ai/">Website</a> · <a href="https://github.com/agent0ai/agent-zero">GitHub repository</a>
+  Forked by <strong><a href="https://github.com/candy-teams">Candy Teams</a></strong><br>
+  Based on <a href="https://github.com/agent0ai/dox">agent0ai/dox</a> by <a href="https://www.agent-zero.ai/">Agent Zero</a>
 </p>
