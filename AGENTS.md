@@ -74,6 +74,16 @@ Default section order:
 5. Run existing verification when relevant
 6. Report any docs intentionally left unchanged and why
 
+## Candy Contracts
+
+These are candy-teams' durable cross-repo rules on top of the stock DOX contract. Closer child docs may tighten, not weaken, these.
+
+- Active repos live under the `candy-teams` GitHub org; source repos we curate stay pinned to their upstream.
+- Security is a priority: never commit secrets, tokens, or raw credentials to any repo. Keys and tokens live in environment/secret stores, never in AGENTS.md or source.
+- Capability first: prefer the platform/stdlib/existing dependency over adding a new one. Smallest working change wins.
+- AGENTS.md updates use direct, terse bullets — no prose diary entries, no duplicated rules across files.
+- Tests: leave one runnable check behind for any non-trivial logic (assert-based self-check or a tiny test), no framework unless the project already has one.
+
 ## User Preferences
 
 When the user requests a durable behavior change, record it here or in the relevant child AGENTS.md

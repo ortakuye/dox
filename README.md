@@ -2,6 +2,10 @@
   <img src="./banner.jpg" alt="DOX" width="100%">
 </p>
 
+## Candy DOX
+
+Candy DOX is the candy-teams-maintained version of DOX: a tiny AGENTS.md framework that gives AI agents precise project context across the repositories we build and operate.
+
 ## How DOX works
 
 DOX is a tiny AGENTS.md framework that gives an AI agent precise project context.
